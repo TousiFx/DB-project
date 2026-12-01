@@ -5,7 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>New Listing - Explore Stays</title>
     <link rel="stylesheet" href="/new.css" />
-    <link rel="stylesheet" href="/css.js" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
   </head>
   <body>
     <div class="form-container">
@@ -16,7 +21,11 @@
         <p>Fill in the details below to list a stay.</p>
       </div>
 
-      <form method="POST" action="/listing" class="listing-form" novalidate>
+      <form
+        method="POST"
+        action="/listing"
+        class="listing-form data-bs-validate"
+      >
         <div class="form-group">
           <label for="title">Property Title *</label>
           <input
@@ -87,5 +96,13 @@
         <button type="submit" class="submit-btn">Publish Listing</button>
       </form>
     </div>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.min.js"
+      integrity="sha384-3Yo3YCoxUQZoPH8he5dQIEAZ/k/vBTLYf1CFU5hE7GYPzQZu3dYpWvBwWKxN+HJZ"
+      crossorigin="anonymous"
+    ></script>
+    <script src="/script/css.js"></script>
   </body>
 </html>

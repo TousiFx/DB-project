@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const forms = document.querySelectorAll("form[listing-form]");
+  const forms = document.querySelectorAll("data-bs-validate");
 
   for (const form of forms) {
     form.addEventListener("submit", (event) => {

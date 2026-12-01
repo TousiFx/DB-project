@@ -5,7 +5,6 @@ const Listing = require("./models/listing.js");
 const path = require("path");
 const methodOverride = require("method-override");
 const ejsMate = require("ejs-mate");
-
 const MONGO_ULR = "mongodb://127.0.0.1:27017/ReserveFlow";
 
 app.set("view engine", "ejs");
