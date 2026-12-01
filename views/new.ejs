@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>New Listing - Explore Stays</title>
     <link rel="stylesheet" href="/new.css" />
+    <link rel="stylesheet" href="/css.js" />
   </head>
   <body>
     <div class="form-container">
@@ -15,7 +16,7 @@
         <p>Fill in the details below to list a stay.</p>
       </div>
 
-      <form method="POST" action="/listing" class="listing-form">
+      <form method="POST" action="/listing" class="listing-form" novalidate>
         <div class="form-group">
           <label for="title">Property Title *</label>
           <input
