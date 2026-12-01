@@ -17,7 +17,12 @@ const listingSchema = new Schema({
   image: {
     type: String,
     default: DEFAULT_IMAGE,
-    set: (v) => (typeof v === "object" ? v.url : v) || DEFAULT_IMAGE,
+    set: (v) => {
+      if (v && typeof v === "object") {
+        return v.url || DEFAULT_IMAGE;
+      }
+      return v || DEFAULT_IMAGE;
+    },
   },
   price: {
     type: Number,

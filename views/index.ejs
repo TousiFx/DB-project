@@ -5,19 +5,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Explore Stays</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 
 <body>
 
   <div class="container">
     <% for(let listing of allLists) { %>
-    <a href="/listing/<%=listing._id%>/page">
+    <a href="/listing/<%= listing._id %>/page" class="card-link">
       <div class="card">
         <div class="img-wrapper">
-          <img src="<%= listing.image.url || listing.image %>" alt="<%= listing.title %>" />
+          <img src="<%= listing.image?.url || listing.image %>" alt="<%= listing.title %>" />
           <div class="price-badge">
-            ₹ <%= listing.price.toLocaleString("en-IN") %> <span>/ night</span>
+            ₹ <%= listing.price ? listing.price.toLocaleString("en-IN") : "N/A" %> <span>/ night</span>
           </div>
         </div>
 
@@ -33,12 +33,14 @@
           </div>
         </div>
       </div>
-      <% } %>
     </a>
+    <% } %>
   </div>
+
   <form method="get" action="/listing/new" class="fixed-btn-form">
     <button type="submit" class="new-btn">+ New Listing</button>
   </form>
+
 </body>
 
 </html>
